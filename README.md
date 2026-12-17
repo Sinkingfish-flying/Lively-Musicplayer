@@ -107,7 +107,7 @@ NFC-Floating-Jukebox/
 ### 4. NFC 切歌准备
 1. 将typec接口与电脑连接，打开播放器电源，将 NFC 小唱片放置在机身顶部感应区，确保 MFRC522 模块正常供电。
 2. 打开串口助手，设置波特率为 `115200 bps`，`8 数据位`，`1 停止位`，`无校验`。
-3. 将 NFC 小唱片放置在机身顶部感应区，记住串口助手显示的 NFC UID, 修改fw/App/User/APP.c 中的 vTask_NFC 函数内的 UID 判断条件。
+3. 将 NFC 小卡片放置在机身顶部感应区，记住串口助手显示的 NFC UID, 修改fw/App/User/APP.c 中的 vTask_NFC 函数内的 UID 判断条件。
 
 ---
 
