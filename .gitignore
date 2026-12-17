@@ -1,34 +1,28 @@
-# --- Keil MDK 编译产物 ---
-Listings/
-Objects/
-DebugConfig/
-RTE/
-*.uvguix.*
-*.uvoptx
-*.scvd
-*.build_log.htm
-*.crf
-*.d
-*.o
+# ===== Keil MDK5 编译输出与临时文件 =====
+**/Objects/
+**/Listings/
+**/DebugConfig/
 *.axf
+*.o
+*.d
+*.crf
 *.dep
 *.htm
 *.lnp
+*.lst
 *.map
-
-# --- STM32CubeMX 临时文件 ---
-*.mxproject
-.mxproject
-
-# --- 硬件 EDA 自动备份与临时文件 ---
-History/
-__Previews/
-*.SchDocPreview
-*.PcbDocPreview
-*.lck
+*.iex
+*.tra
 *.bak
+*.scvd
+*.build_log.htm
 
-# --- 系统与编辑器垃圾文件 ---
+# ===== 编译产物二进制 =====
+*.hex
+*.bin
+
+# ===== 操作系统与 Office 临时文件 =====
 .DS_Store
 Thumbs.db
-.vscode/
+desktop.ini
+~$*
